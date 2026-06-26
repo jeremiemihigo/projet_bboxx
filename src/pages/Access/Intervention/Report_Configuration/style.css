@@ -1,0 +1,45 @@
+.table-container {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* HEADER */
+.custom-table thead tr {
+  font-weight: bold;
+  font-size: 16px;
+  padding: 12px;
+}
+
+.custom-table th,
+.custom-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+/* STRIPES */
+.custom-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/* HOVER */
+.custom-table tbody tr:hover {
+  background: #f1f7ff;
+  transition: 0.2s;
+}
+
+/* LISTS */
+.custom-table ol {
+  padding-left: 18px;
+  margin: 0;
+}

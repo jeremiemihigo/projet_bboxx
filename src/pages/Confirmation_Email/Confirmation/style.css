@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+}
+
+.verification-container {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.verification-card {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.verification-card h1 {
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.verification-card p {
+  color: #6b7280;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.code-input {
+  width: 100%;
+  padding: 16px;
+  font-size: 28px;
+  text-align: center;
+  letter-spacing: 10px;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.code-input:focus {
+  border-color: #002d72;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #002d72;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #002d72;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.message {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #dcfce7;
+  color: #166534;
+}

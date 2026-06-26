@@ -1,0 +1,19 @@
+.chats .co {
+  background-color: #dedede;
+  width: 100%;
+  padding: 0px 5px;
+  border-radius: 5px;
+  margin-top: 5px;
+  margin-right: 40px;
+}
+.chats > div > p {
+  font-size: 12px;
+  padding: 0;
+  margin: 0px 20px;
+  text-align: justify;
+}
+.chats > div .heures {
+  font-size: 10px;
+  text-align: right;
+  font-weight: 700;
+}

@@ -1,0 +1,58 @@
+/* Modifier la largeur de la scrollbar */
+::-webkit-scrollbar {
+  width: 2px; /* Réduire la largeur de la scrollbar verticale */
+  height: 2px; /* Réduire la hauteur de la scrollbar horizontale */
+}
+
+/* Modifier l'apparence du track (fond de la scrollbar) */
+::-webkit-scrollbar-track {
+  background: #f1f1f1; /* Couleur du fond */
+}
+
+/* Modifier l'apparence du thumb (curseur de la scrollbar) */
+::-webkit-scrollbar-thumb {
+  background: #888; /* Couleur du curseur */
+  border-radius: 5px; /* Arrondir le curseur */
+}
+
+/* Changer la couleur du curseur au survol */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+* {
+  scrollbar-width: thin; /* Options : auto | thin | none */
+  scrollbar-color: #888 #f1f1f1; /* thumb (curseur) | track (fond) */
+}
+
+body {
+  -ms-overflow-style: none; /* Cache la scrollbar */
+}
+
+body::-webkit-scrollbar {
+  display: none; /* Cache la scrollbar pour WebKit */
+}
+.customer_shop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.Pending {
+  color: rgb(120, 63, 225);
+  font-weight: bolder;
+}
+.Reachable {
+  color: green;
+  font-weight: bolder;
+}
+.Remind,
+.Unreachable {
+  color: rgb(226, 90, 22);
+  font-weight: bolder;
+}
+.select__ {
+  display: flex;
+}
+.listemain {
+  height: 100vh;
+}

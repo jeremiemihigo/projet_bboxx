@@ -1,0 +1,27 @@
+:root {
+  --color-light: rgba(132, 139, 200, 0.18);
+  --color-white: #fff;
+  --card-border-radius: 2rem;
+  --card-padding: 10px;
+  --box-shadow: 0 2rem 3rem var(--color-light);
+  --color-dark-variant: #677483;
+}
+
+.selected {
+  background-color: #dedede;
+  padding: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bolder;
+  width: 90%;
+}
+.notSelected {
+  border: 1px solid black;
+  font-weight: bolder;
+  font-size: 12px;
+  padding: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 90%;
+}

@@ -1,0 +1,102 @@
+.select-custom {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+  appearance: none; /* enlève le style natif */
+}
+
+/* Effet au focus */
+.select-custom:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+}
+
+/* Ajout d'une flèche personnalisée */
+.select-custom {
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%23333' height='20' viewBox='0 0 20 20' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M5 7l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px;
+}
+
+/* Désactivé */
+.select-custom:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+/* checkbox */
+.checkbox-custom {
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background-color: transparent;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+/* hover */
+.checkbox-custom:hover {
+  border-color: #9ca3af;
+}
+
+/* checked */
+.checkbox-custom:checked {
+  background-color: #7c3aed; /* brand */
+  border-color: #7c3aed;
+}
+
+/* icône check */
+.checkbox-custom:checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 5px;
+  height: 9px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: translate(-50%, -60%) rotate(45deg);
+}
+
+/* focus */
+.checkbox-custom:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+/* label */
+.checkbox-label {
+  font-size: 14px;
+  color: #1f2937;
+}
+
+/* DARK MODE */
+.dark .checkbox-custom {
+  border-color: #374151;
+  background-color: #111827;
+}
+
+.dark .checkbox-custom:checked {
+  background-color: #7c3aed;
+  border-color: #7c3aed;
+}

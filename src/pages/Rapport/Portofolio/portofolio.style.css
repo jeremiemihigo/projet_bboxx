@@ -1,0 +1,95 @@
+.agent_stat {
+  display: flex;
+  gap: 20px;
+}
+.agent_stat > div > p,
+.agent_div .agent_name {
+  padding: 0;
+  margin: 0;
+}
+.agent_stat > div > p {
+  text-align: center;
+}
+.agent_name {
+  font-weight: bolder;
+  font-size: 13px;
+}
+
+.table-container {
+  overflow-x: auto;
+  max-width: 100%;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.rapport-table {
+  border-collapse: collapse;
+  width: max-content;
+  min-width: 100%;
+  font-size: 13px;
+  font-family: Arial, sans-serif;
+}
+
+.rapport-table th,
+.rapport-table td {
+  border: 1px solid #e5e7eb;
+  text-align: center;
+  padding: 6px;
+  min-width: 40px;
+}
+
+.rapport-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.rapport-table tbody tr:hover {
+  background: #eef6ff;
+}
+
+/* Mois */
+.month-header {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 14px;
+}
+
+/* Jours */
+.day-header {
+  background: #dbeafe;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+/* Colonne Agent fixe */
+.sticky-col {
+  position: sticky;
+  left: 0;
+  background: white;
+  z-index: 3;
+}
+
+.agent-name {
+  font-weight: 600;
+  text-align: left;
+  padding-left: 12px;
+}
+
+/* Totaux */
+.total-header {
+  background: #16a34a;
+  color: white;
+  font-weight: bold;
+}
+
+.total-cell {
+  background: #dcfce7;
+  font-weight: bold;
+  color: #166534;
+}
+
+/* Valeurs nulles */
+.rapport-table td:empty {
+  background: #fafafa;
+}

@@ -1,0 +1,231 @@
+.alignRight {
+  float: right;
+  width: 50px;
+  height: 50px;
+  margin: 3px;
+}
+.pDemande {
+  font-size: 12px;
+  text-align: justify;
+  clear: both;
+  text-wrap: wrap;
+}
+.alignLeft {
+  text-align: right;
+  font-size: 6px;
+}
+.textField {
+  margin-top: 15px;
+}
+a {
+  text-decoration: none;
+  text-transform: none;
+}
+.carteRetard {
+  width: 100%;
+  cursor: pointer;
+}
+
+.carteRetard .secondP {
+  font-size: 12px;
+}
+.carteRetard .retard,
+.agent {
+  font-size: 12px;
+  padding: 0;
+  margin: 0;
+}
+.imageMateriel {
+  height: 30rem !important;
+  width: 100vw;
+}
+
+.allP > p {
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+}
+.red {
+  color: red;
+  font-weight: bolder;
+}
+.green {
+  color: green;
+  font-weight: bolder;
+}
+.inconSend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: green;
+}
+
+.dateSpan {
+  font-size: 10px;
+  text-align: right;
+  margin: 0;
+  padding: 0;
+}
+@media screen and (max-width: 752px) {
+}
+
+.jrDate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  width: 50%;
+}
+.regionDemande {
+  background-color: rgb(220, 216, 235);
+  padding: 3px;
+  border-radius: 5px;
+  font-weight: bolder;
+  text-align: center;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.regionDemande > p,
+.cardMessage,
+.cardMessage > p,
+.reclamationP > p {
+  margin: 0;
+  padding: 0;
+}
+.nombre {
+  background-color: rgb(25, 8, 88);
+  padding: 5px 10px;
+  color: white;
+}
+.cardMessage {
+  background-color: #dedede;
+  margin-bottom: 5px;
+  padding: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.createdAt {
+  font-size: 11px;
+  text-align: right;
+}
+.btnReponse {
+  width: 100%;
+  border-radius: 10px;
+  color: white;
+  font-weight: bolder;
+  background-color: rgb(24, 24, 58);
+  padding: 10px;
+}
+.btnReponse:hover {
+  transition: 0.5s ease-out all;
+  background-color: rgb(15, 37, 15);
+}
+.justifyCenter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tools {
+  background-color: rgb(24, 24, 58);
+  color: white;
+  padding: 2px;
+  border-radius: 10px;
+}
+
+.messageCo {
+  font-size: 11px;
+  background-color: rgb(196, 185, 216);
+  padding: 2px 10px;
+  border-radius: 20px;
+  margin: 1px 0px;
+}
+.messageAgent {
+  font-size: 11px;
+  background-color: rgb(226, 222, 233);
+  padding: 2px 10px;
+  margin: 1px 0px;
+  margin-bottom: 2px;
+}
+.colorGreen {
+  background-color: rgb(206, 230, 206);
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 5px;
+  width: 100%;
+  margin-bottom: 4px;
+}
+.colornogreen {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+  width: 100%;
+  margin-bottom: 4px;
+}
+.demandeJsx > p {
+  padding: 3px 10px;
+  margin: 0px;
+  font-weight: 500;
+  font-size: 12px;
+}
+.demandeJsx {
+  position: relative;
+  padding: 10px;
+}
+.reponseListe > p {
+  padding: 0;
+  margin-top: 2px;
+  font-size: 12px;
+  margin: 0;
+}
+
+.listeDemandeFeedback {
+  height: 70vh;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+.codeClient {
+  cursor: pointer;
+}
+.codeClient:hover {
+  color: blue;
+  font-weight: bolder;
+}
+
+.recent > p {
+  font-size: 12px;
+  padding: 0px;
+  margin: 0px;
+}
+.recent {
+  margin-bottom: 10px;
+  background-color: #dedede;
+  border-radius: 10px;
+  text-align: center;
+}
+.codeclient {
+  font-weight: bolder;
+}
+.name {
+  font-size: 9px !important;
+  opacity: 0.6;
+}
+
+.optionsicons {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+.reponse_component {
+  display: flex;
+  position: relative;
+  gap: 10px;
+  position: fixed;
+  right: 10px;
+  width: 63%;
+}
+.reponse_component > div {
+  width: 50%;
+}

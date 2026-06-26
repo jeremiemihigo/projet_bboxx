@@ -1,0 +1,47 @@
+.select_message {
+  background: #f5f7fb;
+  border-left: 4px solid #1976d2;
+  box-shadow: 0 2px 12px rgba(60, 72, 130, 0.09);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.not_select {
+  background: #fff;
+  border-left: 4px solid transparent;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.file {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #fafbfc;
+  border-radius: 6px;
+  padding: 4px 8px;
+  margin-top: 5px;
+  box-shadow: 0 1px 4px rgba(60, 72, 130, 0.06);
+  font-size: 14px;
+}
+
+.file_image {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e3eafc;
+  border-radius: 4px;
+}
+
+.imagefile {
+  margin-top: 4px;
+  display: flex;
+  gap: 6px;
+}
+
+.MuiBadge-badge {
+  top: 8px !important;
+  right: 8px !important;
+  font-size: 0.8em;
+  padding: 2px 5px;
+}

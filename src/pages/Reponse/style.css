@@ -1,0 +1,86 @@
+.lot {
+  background-color: #002d72;
+  color: white;
+  padding: 5px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: bolder;
+  margin-top: 10px;
+  margin-bottom: 3px;
+}
+.gridReponse {
+  background-color: #b5b6eb;
+  border-radius: 10px;
+  margin: 5px;
+  padding: 5px;
+  font-size: 12px;
+}
+.gridReponse > p {
+  font-size: 12px;
+}
+.reponseClasse > p {
+  padding: 0;
+  margin: 3px;
+  font-size: 12px;
+}
+.customer_name {
+  font-weight: bolder;
+}
+.marge {
+  width: 100%;
+  background-color: rgb(29, 29, 61);
+  height: 3px;
+}
+
+.divAppel {
+  display: flex;
+  margin-bottom: 15px;
+}
+.divAppel > div {
+  margin-right: 10px;
+  border-radius: 5px;
+  border: 1px solid black;
+  min-width: 8rem;
+  cursor: pointer;
+  font-weight: bolder;
+  text-align: center;
+  transition: 0.5s ease-out;
+}
+.divAppel > div > p {
+  padding: 0;
+  margin: 0;
+  font-size: 12px;
+}
+.title {
+  font-size: 13px;
+  font-weight: 700;
+}
+.values {
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+.downgrade > p {
+  padding: 0;
+  margin: 0;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+.downgrade > p > span {
+  opacity: 0.5;
+  font-weight: bolder;
+}
+.downgradeP {
+  background-color: rgb(0, 169, 224);
+  color: white;
+  padding: 10px !important;
+  font-size: 13px;
+  font-weight: bolder;
+}
+.downgrade > a {
+  text-decoration: none;
+}
+.papierConv {
+  padding: 10px;
+  margin: 10px;
+}

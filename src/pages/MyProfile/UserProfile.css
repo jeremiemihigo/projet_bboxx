@@ -1,0 +1,108 @@
+/* CSS AGAIN */
+.profile-wrapper {
+  padding: 40px 0;
+  width: 30%;
+}
+.user-card {
+  padding: 40px 0;
+  width: 70%;
+}
+
+.profile-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.profile-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Avatar */
+.avatar-group {
+  position: relative;
+  cursor: pointer;
+}
+
+.avatar-container {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #3b82f6;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.avatar-group:hover .avatar-overlay {
+  opacity: 1;
+}
+
+/* Buttons */
+.select-btn {
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid #3b82f6;
+  background: transparent;
+  color: #2563eb;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.select-btn:hover {
+  background: #eff6ff;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+  transition: all 0.2s ease;
+}
+
+.save-btn:hover {
+  background: #1d4ed8;
+}
+
+.profile_container {
+  display: flex;
+  gap: 20px;
+}
